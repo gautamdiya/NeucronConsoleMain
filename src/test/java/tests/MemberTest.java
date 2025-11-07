@@ -16,52 +16,32 @@ public class MemberTest extends BaseTest{
 	@Test(priority=1)
 	public void addMemberTest() throws InterruptedException {
 		page.navigate("http://localhost:8080/");
-		//String email = TestDataStore.latestEmail;
-        //String password = TestDataStore.latestPassword;
-		LoginPage loginPage = new LoginPage(page);
-		loginPage.login("gautamdiya25@gmail.com", "RAJ.23renu");
-	    //loginPage.login(email, password);
+		String email = TestDataStore.latestEmail;
+        String password = TestDataStore.latestPassword;
+        LoginPage loginPage = new LoginPage(page);
+	    loginPage.login(email, password);
         MembersPage memberpage = new MembersPage(page);
         memberpage.addMember();
        
         
     }
-	@Test
+	@Test(priority=2)
 	public void searchMemberTest() throws InterruptedException {
-		page.navigate("http://localhost:8080/");
-		//String email = TestDataStore.latestEmail;
-        //String password = TestDataStore.latestPassword;
-		LoginPage loginPage = new LoginPage(page);
-		loginPage.login("gautamdiya25@gmail.com", "RAJ.23renu");
-	    //loginPage.login(email, password);
         MembersPage memberpage = new MembersPage(page);
         memberpage.searchMember();
 	}
-	@Test
+	@Test(priority=5)
 	public void deleteMemberTest() {
-		page.navigate("http://localhost:8080/");
-		//String email = TestDataStore.latestEmail;
-        //String password = TestDataStore.latestPassword;
-		LoginPage loginPage = new LoginPage(page);
-		loginPage.login("gautamdiya25@gmail.com", "RAJ.23renu");
-	    //loginPage.login(email, password);
         MembersPage memberpage = new MembersPage(page);
         memberpage.deleteMember();
 	}
-	@Test
+	@Test(priority=3)
 	public void updateRoleTest() {
-		page.navigate("http://localhost:8080/");
-		LoginPage loginPage = new LoginPage(page);
-		loginPage.login("gautamdiya25@gmail.com", "RAJ.23renu");
-	    //loginPage.login(email, password);
         MembersPage memberpage = new MembersPage(page);
         memberpage.updateRole();
 	}
-	@Test
+	@Test(priority=4)
 	public void filterMemberTest() {
-		page.navigate("http://localhost:8080/");
-		LoginPage loginPage = new LoginPage(page);
-		loginPage.login("gautamdiya25@gmail.com", "RAJ.23renu");
 		MembersPage memberpage = new MembersPage(page);
         memberpage.filterMembers();
 	}

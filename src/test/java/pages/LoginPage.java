@@ -15,7 +15,7 @@ public class LoginPage {
 	        this.loginPageButton=page.locator("//a[normalize-space()='Log In']");
 	        this.usernameInput = page.locator("//input[@placeholder='name@example.com']");
 	        this.passwordInput = page.locator("//input[@placeholder='••••••••']");
-	        this.loginButton = page.locator("//button[normalize-space()='Log In']");
+	        this.loginButton = page.locator("//button[normalize-space()='Sign In']");
 	    }
 
 	    public void login(String user, String pass) {

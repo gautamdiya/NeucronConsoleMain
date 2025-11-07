@@ -8,17 +8,17 @@ public class SupportPage {
     private Locator fullName;
     private Locator email;
     private Locator subject;
-    private Locator priority;
+    private Locator priority; 
     private Locator concernField;
     private Locator attachment;
-    private Locator submitTicketButton;
+    private Locator submitTicketButton; 
     private Locator cancelButton;
     private Locator previousTicketsButton;
     private Locator searchAssetsField;
-    
+      
 
     public SupportPage(Page page) {
-        this.page = page;
+        this.page = page; 
         this.fullName=page.locator("//input[@placeholder='Enter Your Full Name']");
         this.email = page.locator("//input[@placeholder='Enter Email Address']");
         this.subject = page.locator("//input[@placeholder='Enter Ticket Subject']");

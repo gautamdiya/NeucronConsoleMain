@@ -14,8 +14,8 @@ public class WalletTest extends BaseTest{
 	@Test(priority=1)
 	public void SetupTest() throws InterruptedException {
 		page.navigate("http://localhost:8080/");
-		String email = "automationtesttimechains@gmail.com";
-        String password = "RAJ.23renu";
+		String email = TestDataStore.latestEmail;
+        String password = TestDataStore.latestPassword;
 		LoginPage loginPage = new LoginPage(page);
 	    loginPage.login(email, password);
         WalletPage walletpage = new WalletPage(page);
@@ -25,19 +25,14 @@ public class WalletTest extends BaseTest{
 	
 	@Test(priority=2)
 	public void KYBModuleTest() {
-		String email = "gautamdiya25@gmail.com";
-        String password = "RAJ.23renu";
+		String email = TestDataStore.latestEmail;
+        String password = TestDataStore.latestPassword;
 	    WalletPage walletpage = new WalletPage(page);
 	    walletpage.KYBModuleSetup();
 	}
 
 	@Test(priority=3)
 	public void createAssetTest() throws InterruptedException{
-		page.navigate("http://localhost:8080");
-		String email = "automationtesttimechains@gmail.com";
-        String password = "RAJ.23renu";
-		LoginPage loginPage = new LoginPage(page);
-	    loginPage.login(email, password);
         WalletPage walletpage = new WalletPage(page);
         walletpage.createAsset();
 	}

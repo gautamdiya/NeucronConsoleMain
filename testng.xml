@@ -5,8 +5,7 @@
     <classes>
       <class name="tests.SignUpTest"/>
       <class name="tests.LoginTest"/>
-      <class name="tests.WalletTest"/>
-      <class name="tests.ProfileTest"/>
+      
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

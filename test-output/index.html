@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\gauta\AppData\Local\Temp\testng-eclipse--2082260736\testng-customsuite.xml</span>
+                    <span>C:\Users\gauta\AppData\Local\Temp\testng-eclipse-1995596905\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -103,7 +103,7 @@
                     <div class="method-list-content failed suite-Default_suite">
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="tests.WalletTest" class="method navigator-link" hash-for-method="createAssetTest">createAssetTest</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="tests.SignUpTest" class="method navigator-link" hash-for-method="ValidSignUpWithTempEmailTest">ValidSignUpWithTempEmailTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-Default_suite -->
@@ -121,40 +121,43 @@
           <div class="suite-Default_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
               <img src="failed.png"/>
-              <span class="class-name">tests.WalletTest</span>
+              <span class="class-name">tests.SignUpTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="createAssetTest">
-                  </a> <!-- createAssetTest -->
-                  <span class="method-name">createAssetTest</span>
+                  <a name="ValidSignUpWithTempEmailTest">
+                  </a> <!-- ValidSignUpWithTempEmailTest -->
+                  <span class="method-name">ValidSignUpWithTempEmailTest</span>
                   <div class="stack-trace">com.microsoft.playwright.impl.TargetClosedError: Error {
   message=&apos;Target page, context or browser has been closed
   name=&apos;TargetClosedError
   stack=&apos;TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:98:36)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:366:39)
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:98:36)
+    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:366:39)
 }
 Call log:
--   - waiting for locator(&quot;//div[contains(text(), &apos;Asset Created&apos;)]&quot;) to be visible
+-   - waiting for locator(&quot;//input[@placeholder=&apos;name@example.com&apos;]&quot;)
 
 	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
 	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
 	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
 	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1060)
-	at com.microsoft.playwright.impl.LocatorImpl.lambda$waitForImpl$8(LocatorImpl.java:634)
+	at com.microsoft.playwright.impl.FrameImpl.fillImpl(FrameImpl.java:335)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$fill$14(FrameImpl.java:325)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
 	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
 	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.LocatorImpl.waitForImpl(LocatorImpl.java:634)
-	at com.microsoft.playwright.impl.LocatorImpl.waitFor(LocatorImpl.java:630)
-	at pages.WalletPage.createAsset(WalletPage.java:137)
-	at tests.WalletTest.createAssetTest(WalletTest.java:42)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:325)
+	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:249)
+	at com.microsoft.playwright.Locator.fill(Locator.java:3075)
+	at pages.SignUpPage.signUp(SignUpPage.java:25)
+	at tests.SignUpTest.ValidSignUpWithTempEmailTest(SignUpTest.java:28)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -186,19 +189,19 @@ Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
   name=&apos;TargetClosedError
   stack=&apos;TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:98:36)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:366:39)
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:98:36)
+    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:366:39)
 }
 Call log:
--   - waiting for locator(&quot;//div[contains(text(), &apos;Asset Created&apos;)]&quot;) to be visible
+-   - waiting for locator(&quot;//input[@placeholder=&apos;name@example.com&apos;]&quot;)
 
 	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
 	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
 	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 36 more
+	... 39 more
 
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
@@ -208,7 +211,7 @@ Call log:
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\gauta\AppData\Local\Temp\testng-eclipse--2082260736\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\gauta\AppData\Local\Temp\testng-eclipse-1995596905\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -217,11 +220,11 @@ Call log:
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;tests.WalletTest&quot;&gt;
+      &lt;class name=&quot;tests.SignUpTest&quot;&gt;
         &lt;methods&gt;
-          &lt;include name=&quot;createAssetTest&quot;/&gt;
+          &lt;include name=&quot;ValidSignUpWithTempEmailTest&quot;/&gt;
         &lt;/methods&gt;
-      &lt;/class&gt; &lt;!-- tests.WalletTest --&gt;
+      &lt;/class&gt; &lt;!-- tests.SignUpTest --&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -263,14 +266,14 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'createAssetTest')
-data.setCell(0, 2, 'tests.WalletTest')
-data.setCell(0, 3, 21820);
+data.setCell(0, 1, 'ValidSignUpWithTempEmailTest')
+data.setCell(0, 2, 'tests.SignUpTest')
+data.setCell(0, 3, 16554);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 21 seconds</span>
+              <span class="suite-total-time">Total running time: 16 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -285,18 +288,9 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">2 ignored methods</span>
+            <span class="header-content">0 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
-            <div class="ignored-class-div">
-              <span class="ignored-class-name">tests.WalletTest</span>
-              <div class="ignored-methods-div">
-                <span class="ignored-method-name">SetupTest</span>
-                <br/>
-                <span class="ignored-method-name">KYBModuleTest</span>
-                <br/>
-              </div> <!-- ignored-methods-div -->
-            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Default_suite" class="panel">
@@ -305,7 +299,7 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">tests.WalletTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">tests.SignUpTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup</span>
                 <span class="method-start">0 ms</span>
@@ -313,12 +307,12 @@ return data;
               <div class="test-method">
                 <img src="failed.png">
                 </img>
-                <span class="method-name">createAssetTest</span>
-                <span class="method-start">6491 ms</span>
+                <span class="method-name">ValidSignUpWithTempEmailTest</span>
+                <span class="method-start">9361 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">28318 ms</span>
+                <span class="method-start">25926 ms</span>
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

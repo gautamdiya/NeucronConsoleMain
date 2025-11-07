@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/6/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Jun 25 09:23:38 IST 2025</td>
+<td>Started on:</td><td>Fri Nov 07 13:39:10 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>75 seconds (75423 ms)</td>
+<tr><td>Total time:</td><td>19 seconds (19835 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,442 +76,28 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='tests.WalletTest.Setup()'><b>Setup</b><br>Test class: tests.WalletTest</td>
-<td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:463)
-	at com.microsoft.playwright.impl.PageImpl.lambda$navigate$47(PageImpl.java:943)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:943)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:42)
-	at com.microsoft.playwright.Page.navigate(Page.java:5491)
-	at tests.WalletTest.Setup(WalletTest.java:16)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 36 more
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1761217448", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1761217448'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:463)
-	at com.microsoft.playwright.impl.PageImpl.lambda$navigate$47(PageImpl.java:943)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:943)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:42)
-	at com.microsoft.playwright.Page.navigate(Page.java:5491)
-	at tests.WalletTest.Setup(WalletTest.java:16)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 36 more
-</pre></div></td>
-<td>0</td>
-<td>tests.WalletTest@41d477ed</td></tr>
-<tr>
-<td title='tests.ProfileTest.KYBDetails()'><b>KYBDetails</b><br>Test class: tests.ProfileTest</td>
-<td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:463)
-	at com.microsoft.playwright.impl.PageImpl.lambda$navigate$47(PageImpl.java:943)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:943)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:42)
-	at com.microsoft.playwright.Page.navigate(Page.java:5491)
-	at tests.ProfileTest.KYBDetails(ProfileTest.java:31)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 36 more
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1214133948", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1214133948'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:463)
-	at com.microsoft.playwright.impl.PageImpl.lambda$navigate$47(PageImpl.java:943)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:943)
-	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:42)
-	at com.microsoft.playwright.Page.navigate(Page.java:5491)
-	at tests.ProfileTest.KYBDetails(ProfileTest.java:31)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError: Target page, context or browser has been closed
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:283:44)
-    at transport.onmessage (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\cli\driver.js:52:57)
-    at Immediate._onImmediate (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\utils\pipeTransport.js:77:34)
-    at process.processImmediate (node:internal/timers:491:21)
-}
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 36 more
-</pre></div></td>
-<td>0</td>
-<td>tests.ProfileTest@3590fc5b</td></tr>
-<tr>
-<td title='tests.SignUpTest.testValidSignUpWithTempEmail()'><b>testValidSignUpWithTempEmail</b><br>Test class: tests.SignUpTest</td>
-<td><div><pre>com.microsoft.playwright.TimeoutError: Error {
-  message=&apos;Timeout 30000ms exceeded.
-  name=&apos;TimeoutError
-  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:75:26)
-    at Frame.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1022:23)
-    at FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:30)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:96:40)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:39)
-}
-Call log:
--   - waiting for locator(&quot;//button[normalize-space()=&apos;Verify Email&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:252)
-	at com.microsoft.playwright.impl.FrameImpl.lambda$click$8(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
-	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:174)
-	at com.microsoft.playwright.Locator.click(Locator.java:2508)
-	at tests.SignUpTest.lambda$0(SignUpTest.java:32)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:128)
-	at com.microsoft.playwright.impl.PageImpl.waitForEventWithTimeout(PageImpl.java:535)
-	at com.microsoft.playwright.impl.PageImpl.waitForPopupImpl(PageImpl.java:503)
-	at com.microsoft.playwright.impl.PageImpl.lambda$waitForPopup$4(PageImpl.java:496)
-	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
-	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
-	at com.microsoft.playwright.impl.PageImpl.waitForPopup(PageImpl.java:496)
-	at com.microsoft.playwright.Page.waitForPopup(Page.java:7908)
-	at tests.SignUpTest.testValidSignUpWithTempEmail(SignUpTest.java:30)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-Caused by: com.microsoft.playwright.TimeoutError: Error {
-  message=&apos;Timeout 30000ms exceeded.
-  name=&apos;TimeoutError
-  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:75:26)
-    at Frame.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1022:23)
-    at FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:30)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:96:40)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:39)
-}
-Call log:
--   - waiting for locator(&quot;//button[normalize-space()=&apos;Verify Email&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:254)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 50 more
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace859690270", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace859690270'><pre>com.microsoft.playwright.TimeoutError: Error {
-  message=&apos;Timeout 30000ms exceeded.
-  name=&apos;TimeoutError
-  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:75:26)
-    at Frame.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1022:23)
-    at FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:30)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:96:40)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:39)
-}
-Call log:
--   - waiting for locator(&quot;//button[normalize-space()=&apos;Verify Email&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:252)
-	at com.microsoft.playwright.impl.FrameImpl.lambda$click$8(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
-	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:174)
-	at com.microsoft.playwright.Locator.click(Locator.java:2508)
-	at tests.SignUpTest.lambda$0(SignUpTest.java:32)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:128)
-	at com.microsoft.playwright.impl.PageImpl.waitForEventWithTimeout(PageImpl.java:535)
-	at com.microsoft.playwright.impl.PageImpl.waitForPopupImpl(PageImpl.java:503)
-	at com.microsoft.playwright.impl.PageImpl.lambda$waitForPopup$4(PageImpl.java:496)
-	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
-	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
-	at com.microsoft.playwright.impl.PageImpl.waitForPopup(PageImpl.java:496)
-	at com.microsoft.playwright.Page.waitForPopup(Page.java:7908)
-	at tests.SignUpTest.testValidSignUpWithTempEmail(SignUpTest.java:30)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: com.microsoft.playwright.TimeoutError: Error {
-  message=&apos;Timeout 30000ms exceeded.
-  name=&apos;TimeoutError
-  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
-    at ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:75:26)
-    at Frame.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1022:23)
-    at FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:30)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:96:40)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:39)
-}
-Call log:
--   - waiting for locator(&quot;//button[normalize-space()=&apos;Verify Email&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:254)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 50 more
-</pre></div></td>
-<td>32</td>
-<td>tests.SignUpTest@4802796d</td></tr>
-<tr>
-<td title='tests.LoginTest.testValidLogin()'><b>testValidLogin</b><br>Test class: tests.LoginTest</td>
-<td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Target page, context or browser has been closed
-	at com.microsoft.playwright.impl.PageImpl$WaitablePageClose.get(PageImpl.java:1494)
-	at com.microsoft.playwright.impl.WaitableRace.get(WaitableRace.java:46)
-	at com.microsoft.playwright.impl.WaitableRace.get(WaitableRace.java:46)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.FrameImpl.waitForNavigationImpl(FrameImpl.java:1041)
-	at com.microsoft.playwright.impl.FrameImpl.waitForURLImpl(FrameImpl.java:1110)
-	at com.microsoft.playwright.impl.PageImpl.lambda$waitForURL$98(PageImpl.java:1624)
-	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
-	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
-	at com.microsoft.playwright.impl.PageImpl.waitForURL(PageImpl.java:1623)
-	at com.microsoft.playwright.impl.PageImpl.waitForURL(PageImpl.java:1609)
-	at com.microsoft.playwright.Page.waitForURL(Page.java:8414)
-	at tests.LoginTest.testValidLogin(LoginTest.java:25)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace79290250", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace79290250'><pre>com.microsoft.playwright.impl.TargetClosedError: Target page, context or browser has been closed
-	at com.microsoft.playwright.impl.PageImpl$WaitablePageClose.get(PageImpl.java:1494)
-	at com.microsoft.playwright.impl.WaitableRace.get(WaitableRace.java:46)
-	at com.microsoft.playwright.impl.WaitableRace.get(WaitableRace.java:46)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.FrameImpl.waitForNavigationImpl(FrameImpl.java:1041)
-	at com.microsoft.playwright.impl.FrameImpl.waitForURLImpl(FrameImpl.java:1110)
-	at com.microsoft.playwright.impl.PageImpl.lambda$waitForURL$98(PageImpl.java:1624)
-	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
-	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
-	at com.microsoft.playwright.impl.PageImpl.waitForURL(PageImpl.java:1623)
-	at com.microsoft.playwright.impl.PageImpl.waitForURL(PageImpl.java:1609)
-	at com.microsoft.playwright.Page.waitForURL(Page.java:8414)
-	at tests.LoginTest.testValidLogin(LoginTest.java:25)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>27</td>
-<td>tests.LoginTest@78691363</td></tr>
-<tr>
-<td title='tests.WalletTest.KYBModule()'><b>KYBModule</b><br>Test class: tests.WalletTest</td>
+<td title='tests.LoginTest.ValidLoginTest()'><b>ValidLoginTest</b><br>Test class: tests.LoginTest</td>
 <td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
   message=&apos;Target page, context or browser has been closed
   name=&apos;TargetClosedError
   stack=&apos;TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:43
     at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
+    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:32)
+    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:931:40)
+    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:1023:29
+    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\progress.js:79:22)
+    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\frameDispatcher.js:157:12)
+    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:98:14)
+    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:366:22)
 }
 Call log:
--   - waiting for locator(&quot;//button[contains(text(),&apos;KYB Module&apos;)]&quot;)
+-   - waiting for locator(&quot;//a[normalize-space()=&apos;Log In&apos;]&quot;)
 
 	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
 	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
@@ -526,57 +112,57 @@ Call log:
 	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
 	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:174)
 	at com.microsoft.playwright.Locator.click(Locator.java:2508)
-	at pages.WalletPage.KYBModuleSetup(WalletPage.java:67)
-	at tests.WalletTest.KYBModule(WalletTest.java:36)
+	at pages.LoginPage.login(LoginPage.java:22)
+	at tests.LoginTest.ValidLoginTest(LoginTest.java:23)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
   message=&apos;Target page, context or browser has been closed
   name=&apos;TargetClosedError
   stack=&apos;TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:43
     at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
+    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:32)
+    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:931:40)
+    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:1023:29
+    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\progress.js:79:22)
+    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\frameDispatcher.js:157:12)
+    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:98:14)
+    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:366:22)
 }
 Call log:
--   - waiting for locator(&quot;//button[contains(text(),&apos;KYB Module&apos;)]&quot;)
+-   - waiting for locator(&quot;//a[normalize-space()=&apos;Log In&apos;]&quot;)
 
 	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
 	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
 	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
 	... 39 more
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace109069556", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace109069556'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace636782475", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace636782475'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
   message=&apos;Target page, context or browser has been closed
   name=&apos;TargetClosedError
   stack=&apos;TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:43
     at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
+    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:32)
+    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:931:40)
+    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:1023:29
+    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\progress.js:79:22)
+    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\frameDispatcher.js:157:12)
+    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:98:14)
+    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:366:22)
 }
 Call log:
--   - waiting for locator(&quot;//button[contains(text(),&apos;KYB Module&apos;)]&quot;)
+-   - waiting for locator(&quot;//a[normalize-space()=&apos;Log In&apos;]&quot;)
 
 	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
 	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
@@ -591,8 +177,8 @@ Call log:
 	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
 	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:174)
 	at com.microsoft.playwright.Locator.click(Locator.java:2508)
-	at pages.WalletPage.KYBModuleSetup(WalletPage.java:67)
-	at tests.WalletTest.KYBModule(WalletTest.java:36)
+	at pages.LoginPage.login(LoginPage.java:22)
+	at tests.LoginTest.ValidLoginTest(LoginTest.java:23)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -624,189 +210,30 @@ Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
   name=&apos;TargetClosedError
   stack=&apos;TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:43
     at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
+    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:79:32)
+    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:931:40)
+    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\frames.js:1023:29
+    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\progress.js:79:22)
+    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\frameDispatcher.js:157:12)
+    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:98:14)
+    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-8899443823006735706\package\lib\server\dispatchers\dispatcher.js:366:22)
 }
 Call log:
--   - waiting for locator(&quot;//button[contains(text(),&apos;KYB Module&apos;)]&quot;)
+-   - waiting for locator(&quot;//a[normalize-space()=&apos;Log In&apos;]&quot;)
 
 	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
 	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
 	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
 	... 39 more
 </pre></div></td>
-<td>3</td>
-<td>tests.WalletTest@41d477ed</td></tr>
-<tr>
-<td title='tests.ProfileTest.Setup()'><b>Setup</b><br>Test class: tests.ProfileTest</td>
-<td><div><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError:Target page, context or browser has been closed
-Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
-    at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
-}
-Call log:
--   - waiting for locator(&quot;//span[normalize-space()=&apos;Profile&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:252)
-	at com.microsoft.playwright.impl.FrameImpl.lambda$click$8(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
-	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:174)
-	at com.microsoft.playwright.Locator.click(Locator.java:2508)
-	at pages.ProfilePage.profileSetUp(ProfilePage.java:76)
-	at tests.ProfileTest.Setup(ProfileTest.java:23)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError:Target page, context or browser has been closed
-Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
-    at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
-}
-Call log:
--   - waiting for locator(&quot;//span[normalize-space()=&apos;Profile&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 39 more
-... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace415565467", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace415565467'><pre>com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError:Target page, context or browser has been closed
-Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
-    at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
-}
-Call log:
--   - waiting for locator(&quot;//span[normalize-space()=&apos;Profile&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
-	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
-	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:252)
-	at com.microsoft.playwright.impl.FrameImpl.lambda$click$8(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
-	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
-	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:243)
-	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:174)
-	at com.microsoft.playwright.Locator.click(Locator.java:2508)
-	at pages.ProfilePage.profileSetUp(ProfilePage.java:76)
-	at tests.ProfileTest.Setup(ProfileTest.java:23)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
-  message=&apos;Target page, context or browser has been closed
-  name=&apos;TargetClosedError
-  stack=&apos;TargetClosedError:Target page, context or browser has been closed
-Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:43
-    at Array.map (&lt;anonymous&gt;)
-    at LongStandingScope.raceMultiple (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:79:32)
-    at Frame.retryWithProgressAndTimeouts (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:931:40)
-    at async C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\frames.js:1023:29
-    at async ProgressController.run (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\progress.js:79:22)
-    at async FrameDispatcher.click (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\frameDispatcher.js:157:12)
-    at async LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\utils\isomorphic\manualPromise.js:94:14)
-    at async FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:98:14)
-    at async DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-4432664579008102654\package\lib\server\dispatchers\dispatcher.js:366:22)
-}
-Call log:
--   - waiting for locator(&quot;//span[normalize-space()=&apos;Profile&apos;]&quot;)
-
-	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
-	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
-	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-	... 39 more
-</pre></div></td>
-<td>2</td>
-<td>tests.ProfileTest@3590fc5b</td></tr>
+<td>12</td>
+<td>tests.LoginTest@4218d6a3</td></tr>
 </table><p>
 </body>
 </html>

@@ -9,10 +9,10 @@ import pages.LoginPage;
 import utils.TestDataStore;
 
 public class LoginTest extends BaseTest {
-
+  
     @Test
     public void ValidLoginTest() throws InterruptedException {
-    	page.navigate("http://localhost:8080/");
+    	page.navigate("https://www.neucron.io");
         LoginPage loginPage = new LoginPage(page);
 
         // Use credentials from SignUp test
@@ -25,4 +25,5 @@ public class LoginTest extends BaseTest {
         page.waitForURL("**/wallet");
         assertTrue(page.url().contains("wallet"));
     }
-}
+}  
+        

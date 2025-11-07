@@ -4,6 +4,7 @@ import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.options.SelectOption;
 
+import utils.PhoneNumberUtil;
 import utils.TestDataStore;
 
 public class ProfilePage {
@@ -53,7 +54,7 @@ public class ProfilePage {
         this.switchButton=page.locator("//button[@role='switch']");
         this.editButton=page.locator("svg.lucide-pencil.cursor-pointer");
         this.saveButton=page.locator("//button[normalize-space()='Save']");
-        this.panNumberField=page.locator("//input[@id=':r37j:-form-item']");
+        this.panNumberField=page.locator("//input[@placeholder='Enter your business PAN number']");
         this.businessNameField=page.locator("//input[@placeholder='Enter your business name']");
         this.businessTypeRadioButton=page.locator("//input[@id='publicType']");
         this.businessmodelRadioButton=page.locator("//input[@id='b2cModel']");
@@ -72,7 +73,7 @@ public class ProfilePage {
         this.cancelButton=page.locator("//button[normalize-space()='Cancel']");
         this.updateButton=page.locator("//button[normalize-space()='Update']");
     }
-    public void profileSetUp() {
+    public void profileSetUp(String tempEmail,String phoneNumber) {
     	page.locator("//span[normalize-space()='Profile']").click();
     		editButton.nth(0).click();
     		nameField.click();
@@ -87,16 +88,17 @@ public class ProfilePage {
     	}
     	if(emailField.isDisabled()) {
     		editButton.nth(2).click();
-    		page.locator("//input[@placeholder='Enter Email Address']").fill("TestingEmail123@gmail.com");
-    		page.locator("//input[@placeholder='Confirm Email Address']").fill("TestingEmail123@gmail.com");
+    		page.locator("//input[@placeholder='Enter Email Address']").fill(tempEmail);
+    		page.locator("//input[@placeholder='Confirm Email Address']").fill(tempEmail);
     		page.locator("//button[normalize-space()='Verify']").click();
     		System.out.println("email");
     	}
     	if(phoneField.isDisabled()) {
     		editButton.nth(3).click();
     		Locator newPhoneNumber=page.locator("//input[@placeholder='New Phone Number']");
-    		newPhoneNumber.fill("9999999999");
+    		newPhoneNumber.fill(phoneNumber);
     		page.locator("//button[normalize-space()='Update']").click();
+    		saveButton.click();
     	}
     	 regionDropdown.click();
          page.locator("div[role='option']:has-text('India'), li[role='option']:has-text('India')").first().click();
@@ -107,8 +109,7 @@ public class ProfilePage {
     	saveButton.click();
     }
     public void kybDetails() {
-    	page.locator("//span[normalize-space()='Profile']").click();
-    	page.locator("//button[@id='radix-:rn:-trigger-kyb']").click();
+    	page.locator("//button[contains(text(),'KYB ')]").click();
     	panNumberField.fill("1234567891");
     	businessNameField.fill("Automation Test");
     	businessTypeRadioButton.click();
@@ -128,7 +129,7 @@ public class ProfilePage {
     	cityField.fill("New Delhi");
     	pinCodeField.fill("110012");
     	countryDropdown.click();
-    	page.locator("(//div[@data-lov-id='src/components/onboarding/KybModuleForm.tsx:688:30'])[111]").first().click();
+    	page.locator("//div[@class='flex items-center px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700 cursor-pointer '][.//img[@alt='India'] and .//span[text()='India']]").click();
     	businessWeb.fill("www.google.com");
     	appStoreLink.fill("www.google.com");
     	updateButton.click();

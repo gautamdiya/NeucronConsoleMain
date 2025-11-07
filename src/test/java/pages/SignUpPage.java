@@ -9,9 +9,12 @@ public class SignUpPage {
     private Locator passwordInput;
     private Locator acceptTerms;
     private Locator signUpButton;
+    private Locator signupbuttonhome;
 
     public SignUpPage(Page page) {
         this.page = page;
+        this.signupbuttonhome=page.locator("//a[contains(@href,'https://console.neucron.io/signup')]");
+        this.userButton=page.locator("//button[normalize-space()='Join as User']");
         this.emailInput = page.locator("//input[@placeholder='name@example.com']");
         this.passwordInput = page.locator("//input[@placeholder='••••••••']");
         this.acceptTerms=page.locator("//button[@id='acceptTerms']");
@@ -19,6 +22,7 @@ public class SignUpPage {
     }
 
     public void signUp(String user, String pass) {
+    	signupbuttonhome.click();
         emailInput.fill(user);
         passwordInput.fill(pass);
         acceptTerms.click();

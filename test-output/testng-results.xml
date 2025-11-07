@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="2" total="3" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-06-27T16:24:38 IST" name="Default suite" finished-at="2025-06-27T16:25:07 IST" duration-ms="28573">
+  <suite started-at="2025-11-07T13:46:03 IST" name="Default suite" finished-at="2025-11-07T13:46:29 IST" duration-ms="26635">
     <groups>
     </groups>
-    <test started-at="2025-06-27T16:24:38 IST" name="Default test" finished-at="2025-06-27T16:25:07 IST" duration-ms="28573">
-      <class name="tests.WalletTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.WalletTest@7b98f307]" started-at="2025-06-27T16:24:38 IST" name="setup" finished-at="2025-06-27T16:24:44 IST" duration-ms="6480" status="PASS">
+    <test started-at="2025-11-07T13:46:03 IST" name="Default test" finished-at="2025-11-07T13:46:29 IST" duration-ms="26635">
+      <class name="tests.SignUpTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SignUpTest@73a1e9a9]" started-at="2025-11-07T13:46:03 IST" name="setup" finished-at="2025-11-07T13:46:12 IST" duration-ms="9342" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createAssetTest()[pri:3, instance:tests.WalletTest@7b98f307]" started-at="2025-06-27T16:24:44 IST" name="createAssetTest" finished-at="2025-06-27T16:25:06 IST" duration-ms="21820" status="FAIL">
+        <test-method signature="ValidSignUpWithTempEmailTest()[pri:0, instance:tests.SignUpTest@73a1e9a9]" started-at="2025-11-07T13:46:12 IST" name="ValidSignUpWithTempEmailTest" finished-at="2025-11-07T13:46:29 IST" duration-ms="16554" status="FAIL">
           <exception class="com.microsoft.playwright.impl.TargetClosedError">
             <message>
               <![CDATA[Error {
@@ -19,14 +19,14 @@
   name='TargetClosedError
   stack='TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:98:36)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:366:39)
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:98:36)
+    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:366:39)
 }
 Call log:
--   - waiting for locator("//div[contains(text(), 'Asset Created')]") to be visible
+-   - waiting for locator("//input[@placeholder='name@example.com']")
 ]]>
             </message>
             <full-stacktrace>
@@ -35,27 +35,30 @@ Call log:
   name='TargetClosedError
   stack='TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:98:36)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:366:39)
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:98:36)
+    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:366:39)
 }
 Call log:
--   - waiting for locator("//div[contains(text(), 'Asset Created')]") to be visible
+-   - waiting for locator("//input[@placeholder='name@example.com']")
 
 at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
 at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
 at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
 at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
-at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1060)
-at com.microsoft.playwright.impl.LocatorImpl.lambda$waitForImpl$8(LocatorImpl.java:634)
+at com.microsoft.playwright.impl.FrameImpl.fillImpl(FrameImpl.java:335)
+at com.microsoft.playwright.impl.FrameImpl.lambda$fill$14(FrameImpl.java:325)
+at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
 at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
 at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
-at com.microsoft.playwright.impl.LocatorImpl.waitForImpl(LocatorImpl.java:634)
-at com.microsoft.playwright.impl.LocatorImpl.waitFor(LocatorImpl.java:630)
-at pages.WalletPage.createAsset(WalletPage.java:137)
-at tests.WalletTest.createAssetTest(WalletTest.java:42)
+at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:325)
+at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:249)
+at com.microsoft.playwright.Locator.fill(Locator.java:3075)
+at pages.SignUpPage.signUp(SignUpPage.java:25)
+at tests.SignUpTest.ValidSignUpWithTempEmailTest(SignUpTest.java:28)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -87,30 +90,30 @@ Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
   name='TargetClosedError
   stack='TargetClosedError:Target page, context or browser has been closed
 Error
-    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\stackTrace.js:36:17)
-    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:89:52)
-    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\utils\isomorphic\manualPromise.js:82:17)
-    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:98:36)
-    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-11201588358043413148\package\lib\server\dispatchers\dispatcher.js:366:39)
+    at captureRawStack (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\stackTrace.js:36:17)
+    at LongStandingScope._race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:89:52)
+    at LongStandingScope.race (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\utils\isomorphic\manualPromise.js:82:17)
+    at FrameDispatcher._handleCommand (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:98:36)
+    at DispatcherConnection.dispatch (C:\Users\gauta\AppData\Local\Temp\playwright-java-13668712606597421488\package\lib\server\dispatchers\dispatcher.js:366:39)
 }
 Call log:
--   - waiting for locator("//div[contains(text(), 'Asset Created')]") to be visible
+-   - waiting for locator("//input[@placeholder='name@example.com']")
 
 at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
 at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
 at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
-... 36 more
+... 39 more
 ]]>
             </full-stacktrace>
           </exception> <!-- com.microsoft.playwright.impl.TargetClosedError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createAssetTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.WalletTest@7b98f307]" started-at="2025-06-27T16:25:06 IST" name="tearDown" finished-at="2025-06-27T16:25:07 IST" duration-ms="233" status="PASS">
+        </test-method> <!-- ValidSignUpWithTempEmailTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SignUpTest@73a1e9a9]" started-at="2025-11-07T13:46:29 IST" name="tearDown" finished-at="2025-11-07T13:46:29 IST" duration-ms="681" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.WalletTest -->
+      </class> <!-- tests.SignUpTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

@@ -4,6 +4,7 @@ import static org.testng.Assert.assertTrue;
 
 import org.testng.annotations.Test;
 
+import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 
 import base.BaseTest;
@@ -15,11 +16,14 @@ import pages.SignUpPage;
 public class SignUpTest extends BaseTest {
 
     @Test
-    public void ValidSignUpWithTempEmailTest() throws Exception {
+    public void ValidSignUpWithTempEmailTestJoinAsUser() throws Exception {
+        Locator usernameInput = page.locator("//input[@placeholder='name@example.com']");
+	    Locator passwordInput = page.locator("//input[@placeholder='••••••••']");
+	    Locator loginButton = page.locator("//button[normalize-space()='Log In']");
         String tempEmail = TempMailsUtils.generateRandomEmail();
         String password = "Test@123";
 
-        page.navigate("http://localhost:8080/");
+        page.navigate("https://www.neucron.io");
         SignUpPage signUpPage = new SignUpPage(page);
         signUpPage.signUp(tempEmail, password);
         TestDataStore.latestEmail = tempEmail;
@@ -30,7 +34,7 @@ public class SignUpTest extends BaseTest {
         Page popup = originalPage.waitForPopup(() -> {
             // The action that opens the new tab
             page.locator("//button[normalize-space()='Verify Email']").click();
-        });
+        }); 
 
         // ✅ Step 2: Wait for the new tab to load
         popup.waitForLoadState();
@@ -43,7 +47,13 @@ public class SignUpTest extends BaseTest {
 
         // ✅ Step 5: Switch back to original tab
         originalPage.bringToFront();
-        page.navigate("http://localhost:8080/login");
+        page.navigate("https://www.neucron.io/login");
+        System.out.println("Signing in with email:-"+ tempEmail);
+        usernameInput.fill(tempEmail);
+	        passwordInput.fill(password);
+	        loginButton.click();
+
+        page.waitForURL("**/wallet");
         assertTrue(page.url().contains("wallet"));
         // Wait for the verification email
 //        var emails = TempMailsUtils.getMessages(tempEmail);

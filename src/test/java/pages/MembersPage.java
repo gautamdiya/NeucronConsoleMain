@@ -44,13 +44,15 @@ public class MembersPage {
     	page.waitForURL("**/members");
     	assertTrue((page.url().equals("http://localhost:8080/members")),"Not navigated to members page");
     	addMemberButton.click();
-    	page.locator("//input[@name='email']").fill("automationtesttimechains@gmail.com");
+    	page.locator("//input[@name='email']").fill("gautamdiya25@gmail.com");
     	roleDropdown.click();
     	page.locator("div[role='option']:has-text('Administrator')").click();
     	inviteMemberButton.click();
     	page.reload();
     	if(page.locator("(//td)[2]").textContent().equalsIgnoreCase("Administrator")) {
     		System.out.println("New Member Added Successfully and Role is also Verified");
+    	}else {
+    		System.out.println("something is not right in the roles");
     	}
     	Locator cells = page.locator("//td");
     	System.out.println("Printing Data of New Member " );
@@ -64,12 +66,12 @@ public class MembersPage {
     	page.locator("//span[normalize-space()='Members']").click();
     	page.waitForURL("**/members");
     	assertTrue((page.url().equals("http://localhost:8080/members")),"Not navigated to members page");
-    	searchMembersField.fill("Tester");
+    	searchMembersField.fill("Gautam");
     	Thread.sleep(2000);
     	Locator results=page.locator("//td[1]//div[@class='font-medium text-gray-900 dark:text-gray-100 flex items-center gap-2']");
     	String searchResults=results.textContent();
     	System.out.println(searchResults);
-    	if(searchResults.equals("Tester")) {
+    	if(searchResults.contains("Gautam")) {
     		System.out.println("Search Memeber is Working Fine!!");
     	}
     }
@@ -102,7 +104,7 @@ public class MembersPage {
     	Locator results=page.locator("(//td[1]//div[@class='font-medium text-gray-900 dark:text-gray-100 flex items-center gap-2'])[1]");
     	String searchResults=results.textContent();
     	System.out.println(searchResults);
-    	if(!searchResults.equals("Tester")) {
+    	if(!searchResults.contains("Gautam")) {
     		System.out.println("Search Memeber is Working Fine!!");
     	}
     }
